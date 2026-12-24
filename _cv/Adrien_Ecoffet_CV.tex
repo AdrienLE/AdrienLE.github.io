@@ -1,0 +1,120 @@
+% Compile with Tectonic from the repository root:
+% tectonic --outdir files _cv/Adrien_Ecoffet_CV.tex
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=.74in,right=.74in,top=.55in,bottom=.45in]{geometry}
+\usepackage{lmodern,enumitem,titlesec}
+\usepackage[unicode,hidelinks,pdftitle={Adrien Ecoffet - Curriculum vitae},pdfauthor={Adrien Ecoffet}]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\hyphenpenalty=3000
+\raggedbottom
+\titleformat{\section}{\scshape\fontsize{12}{14}\selectfont}{}{0pt}{}[\vspace{-3pt}\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+\newenvironment{entries}{\begin{itemize}[leftmargin=17pt,label={},topsep=0pt,partopsep=0pt,parsep=0pt,itemsep=5pt]}{\end{itemize}}
+\newenvironment{work}{\begin{itemize}[leftmargin=21pt,label=\textbullet,topsep=1pt,partopsep=0pt,itemsep=1pt,parsep=0pt]}{\end{itemize}}
+\newenvironment{refs}{\begin{itemize}[leftmargin=33pt,label=\textbullet,topsep=0pt,partopsep=0pt,itemsep=5pt,parsep=0pt]}{\end{itemize}}
+\newcommand{\me}{\textbf{Ecoffet, A.}}
+\newcommand{\rowdate}[2]{#1\hfill\textit{#2}\par}
+\newcommand{\patent}[2]{\href{https://patents.google.com/patent/US#1/en}{#2}}
+\begin{document}
+\fontsize{10.3}{12.1}\selectfont
+{\centering
+{\LARGE\bfseries ADRIEN ECOFFET\par}
+\vspace{4pt}
+Research Scientist, OpenAI\par}
+\vspace{6pt}
+\href{https://adrien.ecoffet.com}{\texttt{adrien.ecoffet.com}}\hfill San Francisco Bay Area\par
+\href{https://github.com/AdrienLE}{\texttt{github.com/AdrienLE}}\hfill\href{mailto:adrien@ecoffet.com}{adrien@ecoffet.com}\par
+\href{https://scholar.google.com/citations?user=FczrreMAAAAJ}{\texttt{scholar.google.com/citations?user=FczrreMAAAAJ}}\par
+
+\section*{Experience}
+\begin{entries}
+\item \textbf{OpenAI} \textit{(San Francisco, CA)}\par
+\rowdate{Research Scientist}{May 2020 -- present}
+\begin{work}
+\item \hyphenpenalty=10000 Alignment researcher, currently working on the science of monitorability, with some interpretability.
+Previously worked on alignment (\href{https://proceedings.mlr.press/v235/burns24b.html}{weak-to-strong generalization}), pretraining (\href{https://openai.com/contributions/gpt-4/}{GPT-4}, \href{https://openai.com/index/introducing-gpt-4-5/}{GPT-4.5}), and reinforcement learning (\href{https://openai.com/index/vpt/}{VPT}).
+I also co-led OpenAI's \href{https://openai.com/index/industrial-policy-for-the-intelligence-age/}{\textit{Industrial Policy for the Intelligence Age}} paper.
+\end{work}
+\item \textbf{Uber} \textit{(San Francisco, CA)}\par
+\rowdate{Research Scientist}{Jun 2019 -- May 2020}
+\rowdate{AI Resident}{Jun 2018 -- Jun 2019}
+\begin{work}
+\item Primary contributor to reinforcement learning and AI safety research leading to publications in Nature, ICML, IJCAI and ALife, as well as NeurIPS workshops, including the \href{https://arxiv.org/abs/2004.12919}{Go-Explore algorithm}, which was published in Nature and received press coverage from New Scientist, Scientific American, and BBC News, among others.
+\end{work}
+\item \textbf{Quora} \textit{(Mountain View, CA)}\par
+\rowdate{Staff Software Engineer}{Jul 2017 -- Jan 2018}
+\rowdate{Software Engineer}{Dec 2013 -- Jul 2017}
+\rowdate{Software Engineering Intern}{Aug 2012 -- Dec 2012}
+\begin{work}
+\item Implemented much of the ads backend as a founding member of the ads team. Key contributor to several search products including full-text search. Significantly increased ads revenue and question answer rates through improving the ML models for ad CTR prediction and feed ranking.
+\end{work}
+\end{entries}
+
+\section*{Education}
+\begin{entries}
+\item \textbf{Johns Hopkins University}\par
+\rowdate{MS Applied and Computational Mathematics}{2026}
+\item \textbf{Georgia Institute of Technology}\par
+\rowdate{MS Computer Science -- Machine Learning}{2018}
+TA for \textit{Computational Photography} and \textit{Reinforcement Learning}
+\item \textbf{École pour l'Informatique et les Nouvelles Technologies (Epitech)}\par
+\rowdate{BS Computer Science}{2013}
+TA for \textit{Functional Programming with OCaml}
+\item \textbf{University of California, San Diego}\par
+\rowdate{Exchange student, Computer Science (Winter, Spring, Summer)}{2013}
+\end{entries}
+
+\section*{Journal and Conference Publications}
+\begin{refs}
+\item Burns, C., Izmailov, P., Kirchner, J.H., Baker, B., Gao, L., Aschenbrenner, L., Chen, Y., \me, Joglekar, M., Leike, J., Sutskever, I. and Wu, J., 2024. \href{https://proceedings.mlr.press/v235/burns24b.html}{Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision}. \textit{ICML}, PMLR 235, pp.~\mbox{4971--5012}.
+\item Baker, B., Akkaya, I., Zhokhov, P., Huizinga, J., Tang, J., \me, Houghton, B., Sampedro, R. and Clune, J., 2022. \href{https://proceedings.neurips.cc/paper_files/paper/2022/hash/9c7008aff45b5d8f0973b23e1a22ada0-Abstract-Conference.html}{Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos}. \textit{Advances in Neural Information Processing Systems (NeurIPS)}, 35.
+\item \me\ and Lehman, J., 2021. \href{https://proceedings.mlr.press/v139/ecoffet21a.html}{Reinforcement learning under moral uncertainty}. \textit{International Conference on Machine Learning (ICML)}, pp. 2926--2936.
+\item \me, Huizinga, J., Lehman, J., Stanley, K.O. and Clune, J., 2021. \href{https://adrien.ecoffet.com/files/go-explore-nature.pdf}{First return, then explore}. \textit{Nature}, 590(7847), pp. 580--586.
+\end{refs}
+
+\newpage
+\section*{Journal and Conference Publications \normalfont\small\textit{(continued)}}
+\begin{refs}
+\item Madotto, A., Namazifar, M., Huizinga, J., Molino, P., \me, Zheng, H., Papangelis, A., Yu, D., Khatri, C. and Tur, G., 2020. \href{https://ijcai.org/proceedings/2020/207}{Exploration based language learning for text-based games}. \textit{International Joint Conference on Artificial Intelligence (IJCAI)}, pp. 1488--1494.
+\item Edwards, A., Sahni, H., Liu, R., Hung, J., Jain, A., Wang, R., \me, Miconi, T., Isbell, C. and Yosinski, J., 2020. \href{https://proceedings.mlr.press/v119/edwards20a.html}{Estimating Q(s, s') with deep deterministic dynamics gradients}. \textit{International Conference on Machine Learning (ICML)}, pp. 2825--2835.
+\item \me, Clune, J. and Lehman, J., 2020. \href{https://arxiv.org/abs/2006.07495}{Open Questions in Creating Safe Open-ended AI: Tensions Between Control and Creativity}. \textit{Artificial Life Conference (ALife)}, pp. 27--35. MIT Press.
+\end{refs}
+
+\section*{Other Publications}
+\begin{refs}
+\item Trout, C., Koyejo, S., Romanosky, S., \ldots, \me, \ldots, Dattani, R., 2026. \href{https://arxiv.org/abs/2607.11999}{Underwriting the Agent Economy: The Blueprint for an AI Insurance Stack}. \textit{arXiv:2607.11999}.
+\item OpenAI, 2026. \href{https://openai.com/index/industrial-policy-for-the-intelligence-age/}{Industrial Policy for the Intelligence Age: Ideas to Keep People First}.
+\item OpenAI et al., 2023. \href{https://arxiv.org/abs/2303.08774}{GPT-4 Technical Report}. \textit{arXiv:2303.08774}.
+\item Kanitscheider, I., Huizinga, J., Farhi, D., Guss, W.H., Houghton, B., Sampedro, R., Zhokhov, P., Baker, B., \me, Tang, J., Klimov, O. and Clune, J., 2021. \href{https://arxiv.org/abs/2106.14876}{Multi-task curriculum learning in a complex, visual, hard-exploration domain: Minecraft}. \textit{arXiv:2106.14876}.
+\item Yu, D., Khatri, C., Papangelis, A., Madotto, A., Namazifar, M., Huizinga, J., \me, Zheng, H., Molino, P., Clune, J., Yu, Z., Sagae, K. and Tür, G., 2019. \href{https://vigilworkshop.github.io/2019}{Commonsense and semantic-guided navigation through language in embodied environment}. \textit{ViGIL Workshop at NeurIPS}.
+\item \me, Huizinga, J., Lehman, J., Stanley, K.O. and Clune, J., 2019. \href{https://arxiv.org/abs/1901.10995}{Go-Explore: A new approach for hard-exploration problems}. \textit{arXiv:1901.10995}.
+\item \me, Huizinga, J., Lehman, J., Stanley, K.O. and Clune, J., 2018. \href{https://www.uber.com/us/en/blog/go-explore/}{Montezuma's Revenge solved by Go-Explore, a new algorithm for hard-exploration problems (sets records on Pitfall, too)}. \mbox{\textit{Uber Engineering Blog}}.
+\end{refs}
+
+\section*{Patents and Patent Applications}
+\begin{refs}
+\item Baker, B., Akkaya, I., Zhokhov, P., Huizinga, J., Tang, J., \me, Houghton, B., Sampedro Gonzalez, R. and Clune, J. \textit{Using machine learning to train and use a model to perform automatic interface actions based on video and input datasets}. U.S. Patents \patent{11887367B1}{11,887,367} (2024) and \patent{12315255B2}{12,315,255} (2025). U.S. Patent Application \patent{20250329162A1}{19/197,993}.
+\item Clune, J.M., \textbf{Ecoffet, A.L.}, Stanley, K.O., Huizinga, J. and Lehman, J.A., Uber Technologies Inc., 2023. \textit{Deep reinforcement learning based models for hard-exploration problems}. U.S. Patent \patent{11829870B2}{11,829,870} (application 16/696,893).
+\end{refs}
+
+\section*{Selected Press Articles}
+\begin{refs}
+\item \textbf{The Deep View}. 2026. \href{https://www.thedeepview.com/newsletter/inside-openai-s-case-for-an-ai-new-deal}{Inside OpenAI's case for an AI New Deal}.
+\item \textbf{Gizmodo}. 2022. An AI Learned to Play Minecraft, and It's Actually Pretty Good.
+\item \textbf{PCMag}. 2022. OpenAI Taught a Neural Network How to Play Minecraft.
+\item \textbf{BBC News}. 2021. AI conquers challenge of 1980s platform games.
+\item \textbf{Scientific American}. 2021. Machine Learning Pwns Old-School Atari Games.
+\item \textbf{New Scientist}. 2021. AI smashes video game high scores by remembering its past success.
+\item \textbf{VentureBeat}. 2021. How AI trained to beat Atari games could impact robotics and drug design.
+\item \textbf{Der Spiegel}. 2021. Künstliche Intelligenz zockt besser als der Mensch (in German).
+\item \textbf{MIT Technology Review}. 2018. Uber has cracked two classic 80s video games by giving an AI algorithm a new type of memory.
+\end{refs}
+
+\section*{Miscellaneous}
+\begin{refs}
+\item Reviewer for ICML (2021 and 2022), NeurIPS (2022) and Nature Computational Science (2021).
+\end{refs}
+\end{document}

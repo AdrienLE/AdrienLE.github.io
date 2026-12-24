@@ -30,7 +30,9 @@
   }
 
   p {
-    text-align: justify;
+    @include breakpoint($small) {
+      text-align: justify;
+    }
   }
 
   a {

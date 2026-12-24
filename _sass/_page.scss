@@ -68,8 +68,10 @@
   
   /* paragraph indents */
   p {
-      margin: 0 0 $indent-var;
+    margin: 0 0 $indent-var;
+    @include breakpoint($small) {
       text-align: justify;
+    }
 
     /* sibling indentation*/
     @if $paragraph-indent == true {
